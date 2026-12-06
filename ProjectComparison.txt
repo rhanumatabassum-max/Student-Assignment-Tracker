@@ -1,0 +1,65 @@
+# STUDENT ASSIGNMENT TRACKER
+# PROJECT COMPARISON REPORT
+
+## 1. Introduction
+
+My project is Student Assignment Tracker.
+
+It is designed to help students manage their academic assignments easily and efficiently.
+
+The main purpose of this project is to organize assignments, track deadlines, and help students complete their academic tasks on time.
+
+## 2. Real-Life Project
+
+I compared my project with MyStudyLife.
+
+MyStudyLife is an online student planner that helps students organize their academic activities, assignments, class schedules, and exams.
+
+Official Website: https://mystudylife.com/
+
+## 3. Feature Comparison
+
+### MyStudyLife Features:
+- Assignment and Task Management
+- Due Date Organization
+- Class Schedule
+- Exam Planning
+- Study Planning
+- Grade Tracking
+
+### My Student Assignment Tracker Features:
+- User Registration
+- User Login
+- Forgot Password
+- Email and Phone Validation
+- Password Validation
+- Add Assignment
+- View Assignments
+- Update Assignment
+- Delete Assignment
+- Search Assignment by Title and Course
+- Filter Assignments by Priority
+- Upcoming Assignments
+- Overdue Assignment Alert
+- File Handling
+
+## 4. Additional Features and Functionalities in My Project
+
+After comparing my project with MyStudyLife, I focused on implementing useful functionalities for students.
+
+My project includes:
+
+1. Search by Title and Course – Students can easily find assignments.
+2. Filter by Priority – Students can organize assignments according to priority.
+3. Upcoming Assignments – Students can check their upcoming deadlines.
+4. Overdue Assignment Alert – The system displays an alert for pending assignments whose due dates have passed.
+5. Password Validation – The system checks password requirements for better security.
+6. File Handling – User and assignment information is stored in files for future use.
+
+## 5. Conclusion
+
+My Student Assignment Tracker is designed to make assignment management easier and more organized for students.
+
+By comparing my project with a real-life student planner, I understood useful features of student management systems and implemented several functionalities in my own project.
+
+This project helped me understand Java OOP concepts, file handling, validation, and real-life software development.
